@@ -1,0 +1,539 @@
+{
+  "apps": [
+    {
+      "packageName": "com.manyulab.glucoseguard",
+      "name": {
+        "en": "Glucose Guard: Blood Sugar",
+        "ko": "혈당 방어선 - 당뇨 혈당 식단 관리 앱",
+        "ja": "血糖ガード - 糖尿病と血糖値の食事管理"
+      },
+      "description": {
+        "en": "Track blood sugar & meals. Manage carbs, sugars, fiber & protein with eGL/GI.",
+        "ko": "당뇨 및 혈당 조절을 위한 맞춤 식단. 탄수화물, 당류, 식이섬유, 단백질 섭취량을 실시간으로 관리하세요.",
+        "ja": "糖尿病や血糖値コントロールのためのカスタマイズ献立。炭水化物、糖質、食物繊維、タンパク質の摂取量をリアルタイムで管理できます。"
+      }
+    },
+    {
+      "packageName": "com.manyulab.lazyhabits",
+      "name": {
+        "en": "Lazy Habits: Tiny Routines",
+        "ko": "귀차니즘 루틴 - 게으름뱅이를 위한 1분 습관",
+        "ja": "めんどくさがりルーティン - 怠け者のための1分習慣"
+      },
+      "description": {
+        "en": "1-minute tiny routines for procrastinators. Real progress, zero friction!",
+        "ko": "귀차니스트를 위한 1분 초소형 루틴! 거창한 목표 대신 시작을 극단적으로 쉽게 만드세요.",
+        "ja": "めんどくさがり屋のための1分超小型ルーティン！大きな目標の代わりに、スタートを極限まで簡単にしましょう。"
+      }
+    },
+    {
+      "packageName": "com.manyulab.omega3",
+      "name": {
+        "en": "Omega-3: Food Nutrient Calc",
+        "ko": "오메가-3: 식품 영양성분 분석",
+        "ja": "オメガ3：食品成分計算機"
+      },
+      "description": {
+        "en": "Analyze nutrients for 3,330 foods, check Omega-3/6 ratios, and manage custom recipes and diets.",
+        "ko": "3,330종 식품 영양소 분석, 오메가-3/6 비율 확인 및 나만의 식단 레시피 관리.",
+        "ja": "3,330種類の食品成分分析、オメガ3/6比率の確認、自分だけの献立レシピ管理。"
+      }
+    },
+    {
+      "packageName": "com.manyulab.kidneyguard",
+      "name": {
+        "en": "Kidney Guardian: CKD Diet",
+        "ko": "신장 지킴이 - 만성콩팥병 식단 관리 앱",
+        "ja": "腎臓サポーター - 慢性腎臓病の食事管理"
+      },
+      "description": {
+        "en": "Track your CKD diet. Easily manage sodium, potassium, phosphorus & protein.",
+        "ko": "만성콩팥병 환자를 위한 맞춤 식단. 나트륨, 칼륨, 인, 단백질 섭취량을 실시간으로 관리하세요.",
+        "ja": "慢性腎臓病患者のためのカスタマイズ献立。ナトリウム、カリウム、リン、タンパク質の摂取量をリアルタイムで管理できます。"
+      }
+    },
+    {
+      "packageName": "com.manyulab.nutrimatch",
+      "name": {
+        "en": "NutriMatch: Smart Meal Planner",
+        "ko": "뉴트리매치 - 스마트 식단 플래너",
+        "ja": "NutriMatch - スマート献立プランナー"
+      },
+      "description": {
+        "en": "Auto-generate optimal meal plans satisfying 100% of your nutrient targets. Smart ingredient swap and family nutrition planning.",
+        "ko": "영양 섭취 기준(KDRIs)을 100% 충족하는 맞춤형 식단 자동 생성. 스마트한 식재료 교체와 온 가족 식단 관리.",
+        "ja": "栄養摂取基準を100%満たすカスタマイズ献立を自動生成。スマートな食材入れ替えと家族の食事管理。"
+      }
+    },
+    {
+      "packageName": "com.manyulab.lottomath",
+      "name": {
+        "en": "Lotto Math",
+        "ko": "로또 매쓰",
+        "ja": "Lotto Math"
+      },
+      "description": {
+        "en": "A lottery prediction app that helps you develop your own lottery strategy and predict winning numbers using various analyses, statistics, and advanced features.",
+        "ko": "다양한 분석과 통계, 고급 기능으로 자신만의 로또 전략을 만들고 당첨을 예측해 볼 수 있는 로또 예측 앱.",
+        "ja": "多様な分析と統計、高度な機能で自分だけのロト戦略を立て、当選を予測できるロト予測アプリです。"
+      }
+    },
+    {
+      "packageName": "com.manyulab.jsoncsvmaster",
+      "name": {
+        "en": "JSON CSV Master",
+        "ko": "JSON CSV Master",
+        "ja": "JSON CSV Master"
+      },
+      "description": {
+        "en": "View JSON/CSV files as tables and convert them with a tap. Supports nested JSON.",
+        "ko": "JSON/CSV 파일을 깔끔한 표로 보고, 터치 한 번으로 변환하세요. 중첩 JSON 변환도 지원합니다.",
+        "ja": "JSON/CSVを綺麗な表で表示し、ワンタップで変換。ネストしたJSONにも対応。"
+      }
+    },
+    {
+      "packageName": "com.manyulab.shoppinglist",
+      "name": {
+        "en": "Shopping List",
+        "ko": "쇼핑 리스트",
+        "ja": "買い物リスト"
+      },
+      "description": {
+        "en": "The smart grocery checklist. Type items once, then add them forever with a tap.",
+        "ko": "빠른 장보기 목록 관리, 심플 쇼핑 리스트. 품목을 한 번만 입력하고, 다음부턴 탭으로 간편하게 메모, 공유하세요.",
+        "ja": "いつもの買い物が驚くほど楽になる買い物メモ。品目を一度入力すれば、あとはタップするだけでリストが完成。"
+      }
+    },
+    {
+      "packageName": "com.manyulab.visionloop",
+      "name": {
+        "en": "Vision Loop - Eye Care & Game",
+        "ko": "비전 루프 - 눈 운동 & 시력 관리",
+        "ja": "Vision Loop - 目の運動と視力ケア"
+      },
+      "description": {
+        "en": "Gamified eye exercises! Relieve strain with daily routines & focus challenges.",
+        "ko": "게임처럼 즐기는 하루 10분 눈 운동! 8자 그리기 루틴으로 눈 피로를 싹 날리세요.",
+        "ja": "ゲーム感覚で楽しむ1日10分の目の運動！8の字描きのルーチンで目の疲れをスッキリ解消。"
+      }
+    },
+    {
+      "packageName": "com.manyulab.bugblitz",
+      "name": {
+        "en": "Bug Blitz",
+        "ko": "벌레 사냥",
+        "ja": "Bug Blitz"
+      },
+      "description": {
+        "en": "A simple reflex game for all ages where you quickly tap on bugs that appear on the screen to catch them.",
+        "ko": "화면에 나타나는 벌레들을 빠르게 탭해서 잡는, 남녀노소 누구나 즐길 수 있는 간단한 순발력 게임.",
+        "ja": "画面に現れる虫を素早くタップして捕まえる、老若男女誰でも楽しめるシンプルな反射神経ゲームです。"
+      }
+    },
+    {
+      "packageName": "com.manyulab.memorize",
+      "name": {
+        "en": "Memorize Numbers",
+        "ko": "외워보아요",
+        "ja": "Memorize Numbers"
+      },
+      "description": {
+        "en": "A brain-training game that improves memory and concentration through number memorization.",
+        "ko": "숫자 암기로 기억력과 집중력을 키우는 두뇌 훈련 게임.",
+        "ja": "数字の暗記で記憶力と集中力を高める脳トレゲームです。"
+      }
+    },
+    {
+      "packageName": "com.manyulab.fibonacci",
+      "name": {
+        "en": "Fibonacci Game",
+        "ko": "피보나치 게임",
+        "ja": "Fibonacci Game"
+      },
+      "description": {
+        "en": "A simple and fun brain-training number puzzle game where you fill in the blanks using the Fibonacci sequence rule that the sum of two adjacent numbers equals the next number.",
+        "ko": "이웃한 두 숫자의 합이 다음 숫자가 되는 피보나치 수열 규칙을 이용해 빈칸을 채우는 간단하고 재미있는 두뇌 훈련 숫자 퍼즐 게임.",
+        "ja": "隣接する2つの数字の和が次の数字になるフィボナッチ数列のルールを利用して空欄を埋める、シンプルで楽しい脳トレ数字パズルゲームです。"
+      }
+    },
+    {
+      "packageName": "com.manyulab.hangulpass",
+      "name": {
+        "en": "Hangul Password: Korean QWERTY",
+        "ko": "한글 암호 생성기 - 쿼티 비밀번호",
+        "ja": "ハングルパスワード：韓国語QWERTY"
+      },
+      "description": {
+        "en": "Create strong, memorable passwords from Korean phrases using the QWERTY layout. Supports Autofill & CSV import.",
+        "ko": "기억하기 쉬운 한글 문구를 쿼티 자판 원리로 강력한 암호로 변환하세요. 자동 완성 및 CSV 가져오기를 지원합니다.",
+        "ja": "覚えやすい韓国語のフレーズをQWERTY配列で強力なパスワードに変換します。自動入力やCSVインポートに対応。"
+      }
+    },
+    {
+      "packageName": "com.manyulab.partfree",
+      "name": {
+        "en": "PartFree - Installment Calc",
+        "ko": "부분 무이자 계산기",
+        "ja": "一部無利息計算機 - 分割払い"
+      },
+      "description": {
+        "en": "Accurately calculate partial interest-free fees and monthly payment plans.",
+        "ko": "복잡한 부분 무이자(다이어트 할부) 수수료와 월별 납부액을 정확하게 계산하세요.",
+        "ja": "複雑な一部無利息（ダイエット分割払い）の手数料と月々の支払額を正確に計算します。"
+      }
+    },
+    {
+      "packageName": "com.manyulab.ghostword",
+      "name": {
+        "en": "Ghost Word - Memory Puzzle",
+        "ko": "고스트 워드 - 순간 기억력 단어 게임",
+        "ja": "Ghost Word - 瞬間記憶パズル"
+      },
+      "description": {
+        "en": "Memorize the appearing letters and find the missing character!",
+        "ko": "단어가 나타나는 위치를 기억하세요! 사라진 유령 글자를 찾아내는 두뇌 퍼즐.",
+        "ja": "文字が現れる位置を記憶し、消えた文字を見つける脳トレパズルゲームです。"
+      }
+    },
+    {
+      "packageName": "com.manyulab.txttabeditor",
+      "name": {
+        "en": "TXT Tab Editor & Note",
+        "ko": "TXT 탭 편집기 & 메모",
+        "ja": "TXT Tab Editor & Note"
+      },
+      "description": {
+        "en": "A multi-functional text editor that allows you to open multiple files in tabs to simultaneously edit and manage notes and TXT files, with a cloud backup feature.",
+        "ko": "여러 파일을 탭으로 열어 메모와 TXT 파일을 동시에 편집하고 관리할 수 있으며, 클라우드 백업 기능까지 갖춘 다기능 텍스트 에디터.",
+        "ja": "複数のファイルをタブで開き、メモとTXTファイルを同時に編集・管理でき、クラウドバックアップ機能まで備えた多機能テキストエディタです。"
+      }
+    },
+    {
+      "packageName": "com.manyulab.txtquicknote",
+      "name": {
+        "en": "TXT QuickNote",
+        "ko": "TXT 퀵메모",
+        "ja": "TXT QuickNote"
+      },
+      "description": {
+        "en": "A convenient notepad app for quickly taking notes and managing TXT files, with data compatibility and backup features.",
+        "ko": "빠르게 메모하고 TXT 파일을 관리할 수 있으며, 데이터 호환 및 백업 기능을 제공하는 간편한 메모장 앱.",
+        "ja": "素早くメモを取り、TXTファイルを管理でき、データ互換およびバックアップ機能を提供する便利なメモ帳アプリです。"
+      }
+    },
+    {
+      "packageName": "com.manyulab.choicechain",
+      "name": {
+        "en": "Choice Chain - Korean Word",
+        "ko": "객관식 끝말잇기 - 두뇌 회전 퍼즐",
+        "ja": "Choice Chain - 韓国語しりとり"
+      },
+      "description": {
+        "en": "Pick the right Korean word! A unique multiple-choice word chain game.",
+        "ko": "보기에서 정답을 콕! 쉽고 빠른 신개념 객관식 끝말잇기. 어휘력과 순발력을 키우세요!",
+        "ja": "選択肢から正解をタップ！新感覚の客観式韓国語しりとり。語彙力と瞬発力を鍛えましょう。"
+      }
+    },
+    {
+      "packageName": "com.manyulab.encircle",
+      "name": {
+        "en": "Encircle",
+        "ko": "Encircle",
+        "ja": "Encircle"
+      },
+      "description": {
+        "en": "An easy and fun arcade action puzzle game, inspired by the surrounding strategy of Baduk (Go).",
+        "ko": "바둑의 포위 규칙을 응용한, 쉽고 재미있는 아케이드 액션 퍼즐 게임.",
+        "ja": "囲碁の包囲ルールを応用した、簡単で楽しいアーケードアクションパズルゲーム。"
+      }
+    },
+    {
+      "packageName": "com.manyulab.tracecalc",
+      "name": {
+        "en": "TraceCalc",
+        "ko": "TraceCalc",
+        "ja": "TraceCalc"
+      },
+      "description": {
+        "en": "A unique and innovative calculator app that lets you quickly enter equations by sliding your finger across the keypad.",
+        "ko": "손가락으로 키패드 위를 미끄러지듯 움직여 원하는 수식을 빠르게 입력하는, 독특하고 혁신적인 계산기 앱.",
+        "ja": "指でキーパッド上を滑らせるようにして、素早く数式を入力できるユニークで革신的な電卓アプリです。"
+      }
+    },
+    {
+      "packageName": "com.manyulab.dragcalc",
+      "name": {
+        "en": "DragCalc",
+        "ko": "DragCalc",
+        "ja": "DragCalc"
+      },
+      "description": {
+        "en": "A calculator app that provides a unique and innovative way to enter numbers by dragging your finger within a touched dial.",
+        "ko": "터치한 다이얼 안에서 손가락을 끌어 숫자를 입력하는 독특하고 혁신적인 방식을 제공하는 계산기 앱.",
+        "ja": "タッチしたダイアル内で指をドラッグして数字を入力する、ユニークで革신的な電卓アプリです。"
+      }
+    },
+    {
+      "packageName": "com.manyulab.colorshield",
+      "name": {
+        "en": "Color Shield",
+        "ko": "색깔 방패",
+        "ja": "Color Shield"
+      },
+      "description": {
+        "en": "A straightforward and fast-paced reaction game where you match the color of your shield to the falling balls to block them.",
+        "ko": "같은 색깔의 공과 방패를 맞춰 내려오는 공들을 막는 직관적이고 빠른 속도감의 순발력 게임.",
+        "ja": "落ちてくるボールと同じ色の盾を合わせて、ボールを防ぐ直感的でスピーディーな反射神経ゲームです。"
+      }
+    },
+    {
+      "packageName": "com.manyulab.matchtower",
+      "name": {
+        "en": "Match Tower",
+        "ko": "매치 타워",
+        "ja": "Match Tower"
+      },
+      "description": {
+        "en": "A fast-paced reflex game where you quickly find and tap a bar of the same length as a moving one to make the tower disappear.",
+        "ko": "움직이는 막대와 같은 길이의 막대를 아래 타워에서 빠르게 찾아 탭하여 타워를 없애는 순발력 게임.",
+        "ja": "動くバーと同じ長さのバーを下のタワーから素早く見つけてタップし、タワーを消す反射神経ゲームです。"
+      }
+    },
+    {
+      "packageName": "com.manyulab.matchcolor",
+      "name": {
+        "en": "Match Color",
+        "ko": "매치 컬러",
+        "ja": "Match Color"
+      },
+      "description": {
+        "en": "A game that trains your reflexes and concentration by quickly matching the color of falling bars with the same color on a tower below.",
+        "ko": "하늘에서 떨어지는 색깔 막대와 아래 타워의 같은 색을 빠르게 터치하며 순발력과 집중력을 기르는 게임.",
+        "ja": "空から落ちてくる色のバーと下のタワーの同じ色を素早くタップすることで、反射神経と集中力を鍛えるゲームです。"
+      }
+    },
+    {
+      "packageName": "com.manyulab.matchglyph",
+      "name": {
+        "en": "Match Glyph",
+        "ko": "매치 글리프",
+        "ja": "Match Glyph"
+      },
+      "description": {
+        "en": "A visual recognition training game where you find and tap the same glyph as the one falling from above among various characters from different languages on a tower below.",
+        "ko": "위에서 떨어지는 다양한 언어의 문자와 같은 문자를 아래 타워에서 찾아 탭하는, 시각적 인식 능력을 훈련하는 게임.",
+        "ja": "空から落ちてくる様々な言語の文字と同じ文字を下のタワーから見つけてタップする、視覚認識能力を鍛えるゲームです。"
+      }
+    },
+    {
+      "packageName": "com.manyulab.matchnumber",
+      "name": {
+        "en": "Match Number",
+        "ko": "매치 넘버",
+        "ja": "Match Number"
+      },
+      "description": {
+        "en": "A simple and fun number puzzle game where you add a number from the tower below to a falling number to match a target number.",
+        "ko": "위에서 떨어지는 숫자와 아래 타워의 숫자를 더해 목표 숫자를 만드는, 간단하고 재미있는 숫자 계산 게임.",
+        "ja": "上から落ちてくる数字と下のタワーの数字を足して目標の数字を作る、シンプルで楽しい数字パズルゲームです。"
+      }
+    },
+    {
+      "packageName": "com.manyulab.matchdirection",
+      "name": {
+        "en": "Match Direction",
+        "ko": "매치 디렉션",
+        "ja": "Match Direction"
+      },
+      "description": {
+        "en": "A reaction-training game where you quickly find and tap the arrow with the same direction as the one falling from above.",
+        "ko": "떨어지는 화살표와 같은 방향의 화살표를 아래 타워에서 빠르게 찾아 탭하는 순발력 훈련 게임.",
+        "ja": "落ちてくる矢印と同じ方向の矢印を下のタワーから素早く見つけてタップする、反射神経トレーニングゲームです。"
+      }
+    },
+    {
+      "packageName": "com.manyulab.hangulcodegame",
+      "name": {
+        "en": "Hangul Code Game",
+        "ko": "한글 암호 게임",
+        "ja": "Hangul Code Game"
+      },
+      "description": {
+        "en": "A Hangul game based on the Fanqie method, an ancient phonetic notation for Chinese characters.",
+        "ko": "한자의 옛 음성 표기법인 반절법을 응용한 한글 게임.",
+        "ja": "漢字の古い発音表記法である反切法を応用したハングルゲームです。"
+      }
+    },
+    {
+      "packageName": "com.manyulab.hyphenate",
+      "name": {
+        "en": "Hyphenate",
+        "ko": "하이픈잇기",
+        "ja": "Hyphenate"
+      },
+      "description": {
+        "en": "A tool that replaces unnecessary spaces in multiple file and folder names with hyphens (-) or other desired strings all at once.",
+        "ko": "여러 파일과 폴더 이름의 불필요한 공백을 하이픈(-)이나 원하는 문자열로 한 번에 치환하는 도구.",
+        "ja": "複数のファイルやフォルダ名にある不要な空白をハイフン(-)や任意の文字列に一括置換するツールです。"
+      }
+    }
+  ],
+  "tools": [
+    {
+      "url": "https://hhtt.kr/web-tools/partial-interest-free-calc",
+      "name": {
+        "en": "Partial Interest-Free Calc",
+        "ko": "부분 무이자 할부 계산기",
+        "ja": "一部無利息計算機"
+      },
+      "description": {
+        "en": "Accurately calculate partial interest-free fees and monthly payment plans.",
+        "ko": "카드사의 무이자 혜택 축소에 대응하는 정밀 계산기. 매월 납부 원금과 수수료를 상세하게 확인하세요.",
+        "ja": "カード会社の一部無利息（ダイエット分割払い）に対応する精密計算機です。月々の支払額と手数料を詳細に確認できます。"
+      }
+    },
+    {
+      "url": "https://hhtt.kr/web-tools/compound-interest-calc",
+      "name": {
+        "en": "Compound Interest Calculator",
+        "ko": "적립식 복리 계산기 (Web)",
+        "ja": "積立複利計算機"
+      },
+      "description": {
+        "en": "Simulate long-term asset growth with interactive rotary dials. Reflects inflation (present value) and dividend tax for realistic financial planning.",
+        "ko": "회전 다이얼로 장기 투자 자산 증식을 실시간으로 시뮬레이션하세요. 물가상승률(현재 가치)과 세금을 반영한 현실적인 재무 계획을 지원합니다.",
+        "ja": "回転ダイヤルで長期的な資産形成をリアルタイムでシ뮬レーションします。インフレ（現在価値）や税金を考慮した現実的な収支計画が可能です。"
+      }
+    },
+    {
+      "url": "https://hhtt.kr/web-tools/jeonse-loan-calc",
+      "name": {
+        "en": "Jeonse Loan & Rent Compare",
+        "ko": "전세대출 한도 & 월세 비교",
+        "ja": "チョンセ貸付・月税比較"
+      },
+      "description": {
+        "en": "Calculate your Jeonse loan limit reflecting 2026 regulations and compare it with monthly rent costs.",
+        "ko": "버팀목, HUG, 스트레스 DSR 3단계가 반영된 전세 대출 한도 계산 및 월세와 주거 비용을 비교해 보세요.",
+        "ja": "2026年の最新規制を反映したチョンセ貸付限度額と利息を計算し、月税（ウォルセ）とのコストを比較します。"
+      }
+    },
+    {
+      "url": "https://hhtt.kr/web-tools/age-calculator",
+      "name": {
+        "en": "Age Calculator Slider",
+        "ko": "만 나이 계산기 슬라이더 (Web)",
+        "ja": "満年齢計算機スライダー"
+      },
+      "description": {
+        "en": "Calculate your international age, Korean age, and days lived in real-time with interactive date sliders. Fast and intuitive.",
+        "ko": "실시간 슬라이더로 만 나이, 세는 나이, 살아온 일수를 즉시 확인하세요. 생년월일과 기준일을 조절하는 인터랙티브 계산기입니다.",
+        "ja": "インタラクティブな日付スライダーで、満年齢、数え年、生きてきた日数をリアルタイムで計算します。素早く直感的です。"
+      }
+    },
+    {
+      "url": "https://hhtt.kr/web-tools/golden-ratio-calc",
+      "name": {
+        "en": "Golden Ratio Calculator",
+        "ko": "황금 비율 계산기 (Web)",
+        "ja": "黄金比計算機"
+      },
+      "description": {
+        "en": "Calculate and visualize the golden ratio (1:1.618) in real-time with an interactive slider. Fast and precise.",
+        "ko": "슬라이더를 사용하여 디자인, 건축, 예술에 필요한 황금 비율(1:1.618)을 실시간으로 확인하고 정밀하게 계산하세요.",
+        "ja": "スライダーを使用して、デザイン、建築、芸術に必要な黄金比（1:1.618）をリアルタイムで確認し、精密に計算します。"
+      }
+    },
+    {
+      "url": "https://hhtt.kr/web-tools/target-return-calc",
+      "name": {
+        "en": "Target Return Calculator",
+        "ko": "목표 수익률 계산기 (Web)",
+        "ja": "目標利益率計算機"
+      },
+      "description": {
+        "en": "Simulate stock and crypto target returns in real-time with interactive rotary dials. Calculates exact sell prices and net profit including fees and taxes.",
+        "ko": "회전 다이얼로 주식, 코인 목표 수익률을 실시간으로 시뮬레이션하세요. 수수료와 세금을 포함한 정확한 매도 단가와 순수익을 계산합니다.",
+        "ja": "回転ダイヤルで株式や仮想通貨の目標利益率をリアルタイムでシミュレーションします。手数料や税金を考慮した正確な売却価格と純利益を計算します。"
+      }
+    },
+    {
+      "url": "https://hhtt.kr/web-tools/korean-password-generator",
+      "name": {
+        "en": "Korean Password Generator",
+        "ko": "한글 쿼티 암호 생성기 (Web)",
+        "ja": "韓国語QWERTYパスワード生成器"
+      },
+      "description": {
+        "en": "Create strong, memorable passwords by converting Hangul phrases into English QWERTY mapping. Simple and secure.",
+        "ko": "기억하기 쉬운 한글 문구를 영문 키보드 배열(쿼티)로 변환하여 보안성이 뛰어난 암호를 생성합니다.",
+        "ja": "覚えやすい韓国語のフレーズをQWERTY配列に変換して、セキュリティの高いパスワードを生成します。"
+      }
+    },
+    {
+      "url": "https://hhtt.kr/web-tools/mortgage-dsr-calc",
+      "name": {
+        "en": "Mortgage & Tax Integrated Calc",
+        "ko": "주담대 & 취득세 통합 계산기",
+        "ja": "住宅担保ローン・取得税計算機"
+      },
+      "description": {
+        "en": "Calculate your mortgage limit reflecting LTV/DTI/DSR and acquisition taxes at once.",
+        "ko": "LTV, DTI, 스트레스 DSR 3단계를 반영한 주택담보대출 한도와 취득세를 한 번에 계산하세요.",
+        "ja": "LTV、DTI、DSR（ストレスDSR第3段階）を反映した住宅担保ローンの限도額と取得税を一度に計算します。"
+      }
+    },
+    {
+      "url": "https://hhtt.kr/web-tools/rotary-percent-calculator",
+      "name": {
+        "en": "Rotary Dial Percent Calculator",
+        "ko": "퍼센트 계산기 회전 다이얼 조절 (Web)",
+        "ja": "回転ダイヤル式パーセント計算機"
+      },
+      "description": {
+        "en": "Calculate percentages in real-time with unique exponential rotary dials. Interactive, precise, and easy to use.",
+        "ko": "독특한 회전 다이얼로 비율값, 일부값, 증감률을 실시간으로 계산하세요. 지수적 조절 기능이 포함된 인터랙티브 퍼센트 계산기입니다.",
+        "ja": "ユニークな回転ダイヤルで、割合、一部の値、増減率をリアルタイムで計算します。指数的な調節機能を備えたインタラクティブな計算機です。"
+      }
+    },
+    {
+      "url": "https://hhtt.kr/web-tools/bmi-calc",
+      "name": {
+        "en": "BMI Calculator Slider",
+        "ko": "체질량지수(BMI) 계산기 슬라이더 (Web)",
+        "ja": "BMI計算機スライダー"
+      },
+      "description": {
+        "en": "Calculate your BMI and obesity category in real-time with interactive sliders for height and weight. Supports metric and imperial units.",
+        "ko": "실시간 슬라이더로 키와 체중을 조절하여 BMI와 비만도를 즉시 확인하세요. 단위 환산 기능이 포함된 인터랙티브 건강 계산기입니다.",
+        "ja": "インタラクティブなスライダーで身長と体重を調節し、BMIと肥満度をリアルタイムで確認できます。単位換算機能付きの健康計算機です。"
+      }
+    },
+    {
+      "url": "https://hhtt.kr/web-tools/real-estate-tax-calc",
+      "name": {
+        "en": "Real Estate Tax Calculator",
+        "ko": "부동산 취득세/양도세 계산기",
+        "ja": "不動産取得税・譲渡所得税計算機"
+      },
+      "description": {
+        "en": "Check your acquisition and capital gains taxes in real-time, reflecting the latest 2026 tax laws.",
+        "ko": "2026년 최신 세법을 반영하여 부동산 취득부터 양도까지, 내가 내야 할 세금을 실시간으로 확인하세요.",
+        "ja": "2026年の最新税法を反映し、不動産の取得から譲渡까지にかかる税金をリアルタイムで計算します。"
+      }
+    },
+    {
+      "url": "https://hhtt.kr/web-tools/height-weight-converter",
+      "name": {
+        "en": "Height & Weight Slider Converter",
+        "ko": "키/체중 단위 환산기 슬라이더 (Web)",
+        "ja": "身長・体重単位換算機スライダー"
+      },
+      "description": {
+        "en": "Convert your height (cm ↔ ft/in) and weight (kg ↔ lb) in real-time with interactive sliders. Fast and precise unit conversion.",
+        "ko": "실시간 슬라이더로 키(cm ↔ ft/in)와 체중(kg ↔ lb) 단위를 즉시 환산하세요. 미터법과 야드파운드법을 지원하는 인터랙티브 도구입니다.",
+        "ja": "インタラクティブなスライダーで、身長（cm ↔ ft/in）と体重（kg ↔ lb）をリアルタイムで換算します。メートル法とヤード・ポンド法に対応しています。"
+      }
+    }
+  ]
+}
