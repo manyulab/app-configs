@@ -1,6 +1,19 @@
 {
   "apps": [
     {
+      "packageName": "com.manyulab.nutrirank",
+      "name": {
+        "en": "Nutrient Rankings & Density",
+        "ko": "영양소 랭킹 - 식품 영양성분 순위 & 영양밀도",
+        "ja": "栄養素ランキング - 食品成分順位＆栄養密度"
+      },
+      "description": {
+        "en": "Rank food nutrients, DMB dry weight basis, 1:1 compare & custom diet formulas.",
+        "ko": "식품 영양성분 및 단백질 랭킹, 건량기준(DMB) 영양밀도, 1:1 비교 및 백분위 맞춤 식단.",
+        "ja": "食品の栄養成分・タンパク質ランキング、乾物基準(DMB)の栄養密度、1:1比較およびパーセンタイルカスタム献立。"
+      }
+    },
+    {
       "packageName": "com.manyulab.glucoseguard",
       "name": {
         "en": "Glucose Guard: Blood Sugar",
