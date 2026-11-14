@@ -1,6 +1,19 @@
 {
   "apps": [
     {
+      "packageName": "com.manyulab.pureclip",
+      "name": {
+        "en": "PureClip: Clipboard & Cleaner",
+        "ko": "퓨어클립: 클립보드 매니저 & 클리너 - 복사 기록",
+        "ja": "PureClip: クリップボードマネージャー＆クリーナー"
+      },
+      "description": {
+        "en": "Unlimited clipboard history, snippet folders, auto URL cleaner & 1-tap wiper.",
+        "ko": "무제한 클립보드 히스토리와 상용구·폴더 정리! 복사 즉시 링크 추적코드 자동 제거, 원터치 메모리 소각 및 홈 위젯·상단바 빠른 복사 지원.",
+        "ja": "無制限のクリップボード履歴と定型文・フォルダ整理！コピー即座にURL追跡コードを自動除去、ワンタップでメモリ消去＆ウィジェット・通知バー対応。"
+      }
+    },
+    {
       "packageName": "com.manyulab.nutrirank",
       "name": {
         "en": "Nutrient Rankings & Density",
