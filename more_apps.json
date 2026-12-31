@@ -1,6 +1,19 @@
 {
   "apps": [
     {
+      "packageName": "com.manyulab.markdownviewer",
+      "name": {
+        "en": "Markdown Viewer: MD Reader",
+        "ko": "마크다운 뷰어: MD 리더 & 편집기",
+        "ja": "Markdown Viewer: MDリーダー＆エディタ"
+      },
+      "description": {
+        "en": "Read .md files offline, edit with syntax highlighting, TOC & PDF export.",
+        "ko": "오프라인 .md 파일 열기·미리보기, 문법 강조 편집기, 자동 목차(TOC), PDF/HTML 내보내기 지원.",
+        "ja": "オフラインで.mdファイルを高速閲覧・編集。シンタックスハイライト、自動目次(TOC)、PDF・HTML書き出しに対応。"
+      }
+    },
+    {
       "packageName": "com.manyulab.pureclip",
       "name": {
         "en": "PureClip: Clipboard & Cleaner",
